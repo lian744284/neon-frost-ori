@@ -1,0 +1,67 @@
+NEON FROST
+==========
+Couch-Koop für zwei Brüder an einem PC oder im Browser an einem Gerät oder Singleplayer allein: Tastatur + Maus, zweite Tastatur-Hälfte (Pfeile + , . /), Controller und im Web Touch. Echte Online-Koop über getrennte Browser bräuchte einen Server/Signaling-Dienst und ist noch nicht drin.
+Top-Down, düsteres Cyberpunk, 10 Ebenen in 5 Vierteln, zwei Bosse, Polizei bis 6 Sterne, Festungen und taktisches Hacking.
+Jahreszeit vor dem Start wählbar; Dynamisch lässt Jahre vergehen. Ein Durchgang dauert etwa eine Stunde.
+
+
+STARTEN
+-------
+1. Die ZIP-Datei komplett entpacken (nicht aus der ZIP heraus starten), z. B. nach Dokumente\NEON_FROST.
+2. Doppelklick auf "NEON FROST starten.bat" (Vollbild).
+   - "NEON FROST im Fenster.bat" startet im Fenster.
+   - "Fehlersuche (mit Konsole).bat" zeigt Fehlermeldungen, falls das Spiel nicht aufgeht.
+3. Controller vor dem Start anstecken.
+
+Es muss nichts installiert werden: Python und alle Bibliotheken liegen im Ordner "runtime".
+Windows fragt beim ersten Start einer heruntergeladenen .bat-Datei eventuell nach ("Der Computer wurde
+geschützt"): "Weitere Informationen" > "Trotzdem ausführen".
+Der Ordner muss beschreibbar sein: das Spiel legt dort settings.json (Einstellungen), profile.json (Statistik)
+und savegame.json (Speicherstand) an.
+Voraussetzung: Windows 10/11, 64 Bit, Grafik mit OpenGL 3.3 (jeder PC der letzten zehn Jahre).
+
+
+STEUERUNG
+---------
+Tastatur + Maus                           Controller
+  WASD           Bewegen                    L-Stick           Bewegen
+  Maus           Zielen                     R-Stick           Zielen
+  Linke Maus     Schießen                   RT                Schießen
+  Rechte Maus/V  Nahkampf                   RB / X            Nahkampf
+  Leertaste      Ausweichrolle              B                 Ausweichrolle
+  E              Interagieren / Aufheben /  A                 Interagieren / Aufheben /
+                 Wiederbeleben                                Wiederbeleben
+  F / Shift      Fähigkeit                  LT                Fähigkeit
+  Q              Waffe wechseln             Y                 Waffe wechseln
+  R              Item benutzen              LB                Item benutzen
+  Tab / C / Rad  Item wählen                Steuerkreuz ←→    Item wählen
+  X              Hack-Modus wechseln        Steuerkreuz ↑↓    Hack-Modus wechseln
+  M              Karte                      Back              Karte
+  + / −          Zoom näher / weiter        R-Stick drücken   Zoom wechseln
+  Esc            Pause                      Start             Pause
+
+Außerdem: F11 Vollbild an/aus, F3 Bildrate anzeigen, F12 Bildschirmfoto.
+Die Steuerung steht auch im Spiel: Titelbild und Pause > Steuerung.
+
+
+GUT ZU WISSEN
+-------------
+- Liegt jemand am Boden, hilft der andere mit E / A wieder auf. Allein rettet ein Klon-Chip.
+- Liegen alle, rettet ein Klon-Chip (Koop zwei, Singleplayer drei). Ohne Chip geht es eine Ebene zurück (höchstens zweimal),
+  danach ist der Lauf vorbei.
+- An jedem Lagerfeuer zwischen den Ebenen wird gespeichert. Im Titel geht es mit "Fortsetzen" weiter.
+- Pause > Optionen: Zoom, Bildschirm, Sitzplatz, Übergang, Fadenkreuz, Grafik-Preset Niedrig bis Ultra,
+  Licht/Schatten/Partikel/Neon/Sichtdistanz (nur Bild)/Nachbearbeitung/Atmosphäre, Render-Skalierung,
+  Jahreszeit (wirkt ab nächster Ebene), 2.5D-Tiefe und vorberechnetes Licht. Niedrig hilft schwachen PCs.
+- Hacking: X / Steuerkreuz ↑↓ wählt den Modus, an Terminals mit E / A ausführen. Kosten, Risiko und Trace zählen.
+- Polizei: Sterne steigen langsam, jede Ebene minus zwei. Bei 6 Sternen jagt MaxTac mit Terminator-Polizei.
+- Titel > Statistik zeigt eure Läufe, Medaillen und Sieg-Sterne.
+- Nach dem ersten Sieg gibt es im Auswahl-Bildschirm den Heiligabend-Modus (Q / Y, schwerer in fünf Stufen)
+  und die Goldspur (M / Back).
+
+
+WEITERENTWICKELN
+----------------
+Der Ordner ist zugleich das komplette Projekt (Quelltext, Git-Verlauf, Projektgedächtnis).
+Wer mit einem KI-Programmieragenten (z. B. Claude Code) weiterbauen will, öffnet diesen Ordner damit.
+Der Agent liest zuerst AGENTS.md; alles Weitere steht in docs/gedaechtnis/ (für Menschen: README.md dort).
