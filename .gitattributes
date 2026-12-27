@@ -1,0 +1,13 @@
+# NEON FROST - Git-Attribute.
+
+# Das Journal wird nur fortgeschrieben. "union" übernimmt beim Zusammenführen die Zeilen beider Seiten;
+# so können zwei Rechner anhängen, ohne dass ein Konflikt entsteht.
+docs/gedaechtnis/journal/*.md merge=union
+
+# Shell-Skripte brauchen LF, auch auf Windows (bash scheitert an CRLF).
+*.sh text eol=lf
+
+# Python- und Batch-Dateien haben gemischte Zeilenenden (LEKTIONEN.md, L-07). Git lässt sie Byte für Byte,
+# sonst entstehen riesige Scheindiffs und exakte Ersetzungen brechen. Diffs bleiben lesbar.
+*.py -text
+*.bat -text
