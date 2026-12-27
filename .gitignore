@@ -1,0 +1,50 @@
+# NEON FROST - was nicht ins Repository gehört.
+# Mit reisen: Quellcode, Startdateien, Gedächtnis (AGENTS.md, CLAUDE.md, docs/, .claude/) und die Musik als mp3.
+# Draußen bleibt alles Erzeugte, Rechnerspezifische und Private.
+
+# Python-Umgebung und Zwischenspeicher (rechnerspezifisch, werden neu erzeugt)
+.venv/
+__pycache__/
+.cache/
+
+# Mitgeliefertes Python des portablen Pakets (groß, entsteht beim Paketbau)
+/runtime/
+
+# Einstellungen, Statistik, Spielstand und Protokolle der Spieler.
+# Der führende Schrägstrich meint nur den Wurzelordner: .claude/settings.json bleibt versioniert.
+/settings.json
+/profile.json
+/savegame.json
+*.bad
+*.tmp
+crash.log
+/logs/
+
+# Sicherungskopien und Nebenordner aus der Zeit vor Git
+stabil_v*/
+/_next/
+
+# Wegwerf-Ausgaben der Werkzeuge und Screenshots aus dem Spiel
+_preview_*
+screenshot_*.png
+
+# Große Medien
+*.mp4
+music/*.wav
+
+# Archiv (alte Sammeldateien, Rohchats): privat, nie einchecken.
+# PLAN.md ist die alte Sammeldatei und bleibt nur lokal.
+/archiv/
+/PLAN.md
+
+# Persönliche Claude-Dateien dieses Rechners
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/*.lock
+
+/stadtgedaechtnis.json
+/direktor.json
+
+# Web-Fassung: erzeugt von web/build.py
+/web/dist/
+/web/.cache/
